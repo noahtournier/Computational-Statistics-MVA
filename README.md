@@ -2,12 +2,12 @@
 
 Solutions to the three labs of the course with theory written in Markdown/LaTeX, algorithms implemented in Python, and results checked against known targets.
 
-| Lab | Theme | Exercises |
-|-----|-------|-----------|
-| [Lab 1](#lab-1--estimation-simulation-and-stochastic-gradient) | Estimation, simulation, stochastic gradient | Uniform model · Gaussian generators · SGD classifier |
-| [Lab 2](#lab-2--mixture-models-and-importance-sampling) | Mixtures, EM, importance sampling | Discrete sampling · EM · PMC |
-| [Lab 3](#lab-3--mcmc-and-stochastic-em) | MCMC and stochastic EM | SAEM · Gibbs sampler · Metropolis–Hastings |
-
+| Lab | Folder | Theme | Exercises |
+|-----|--------|-------|-----------|
+| Lab 1 | [`TP1`](TP1) | Estimation, simulation, stochastic gradient | Uniform model · Gaussian generators · SGD classifier |
+| Lab 2 | [`TP2`](TP2) | Mixtures, EM, importance sampling | Discrete sampling · EM · PMC |
+| Lab 3 | [`TP3`](TP3) | MCMC and stochastic EM | SAEM · Gibbs sampler · Metropolis–Hastings |
+ 
 
 ## Getting started
 
@@ -26,18 +26,21 @@ Lab 1 (Exercise 3) downloads the Heart Disease dataset through `ucimlrepo`, so i
 
 ```
 .
-├── lab1/
-│   ├── EX1.ipynb
-│   ├── EX2.ipynb
-│   └── EX3.ipynb
-├── lab2/
-│   ├── EX1.ipynb
-│   ├── EX2.ipynb
-│   ├── EX3.ipynb
-│   └── data/
-├── lab3/
-│   ├── EX1.ipynb
-│   ├── EX2.ipynb
-│   └── EX3.ipynb
+├── TP1/
+    ├── TP-1.pdf
+    ├── EX1.ipynb
+    ├── EX2.ipynb
+    └── EX3.ipynb
+├── TP2/
+    ├── TP-2.pdf
+    ├── EX1.ipynb
+    ├── EX2.ipynb
+    ├── EX3.ipynb
+    └── data/
+├── TP3/
+    ├── TP-3.pdf
+    ├── EX1.ipynb
+    ├── EX2.ipynb
+    └── EX3.ipynb
 └── README.md
 ```
